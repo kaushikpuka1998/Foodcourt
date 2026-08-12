@@ -1,0 +1,18 @@
+# dependencies
+backend/node_modules/
+frontend/node_modules/
+
+# builds
+frontend/dist/
+
+# environment files
+.env
+.env.*
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+
+# local editor/system files
+.DS_Store
+.idea/
